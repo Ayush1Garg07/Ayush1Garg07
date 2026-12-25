@@ -1,5 +1,5 @@
 <h1 align="center">👋 Hi, I'm <span style="color:#58a6ff;">Ayush Garg</span></h1>
-<h3 align="center">⚙️ Systems Software Engineer & Low-Level Programming Enthusiast </h3>
+<h3 align="center">⚙️ Software Engineer & Low-Level Programming Enthusiast </h3>
 
 ---
 
