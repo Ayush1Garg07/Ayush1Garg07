@@ -2,7 +2,7 @@
 <!--           HEADER               -->
 <!-- ============================== -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=220&section=header&text=Parbhat%20Bansal&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer&descAlignY=58"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=220&section=header&text=Ayush%20Garg&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Backend%20Developer&descAlignY=58"/>
 </p>
 
 <h1 align="center">
