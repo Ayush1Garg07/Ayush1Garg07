@@ -37,7 +37,7 @@ I'm a **Software Engineer** passionate about building software that solves **rea
 
 - 💻 I'm passionate about software engineering and building efficient, scalable, and reliable applications.
 - 🧩 I enjoy solving challenging problems, exploring new technologies, and turning ideas into practical software solutions.
-- 🌱 Currently strengthening my knowledge of Data Structures & Algorithms, Backend Development, Operating Systems, and Computer Networks.
+- 🌱 Currently strengthening my knowledge of DSA, Backend Development, Operating Systems, and Computer Networks.
 - 💬 Ask me about C++, Java, Python, DSA, Backend Development, or Software Engineering.
 - 🎯 Goal: Build impactful software, continuously improve my engineering skills, and contribute to meaningful projects.
 - ⚡ Fun fact: National-level football player ⚽ – bringing the same teamwork, discipline, and competitive spirit to engineering!
